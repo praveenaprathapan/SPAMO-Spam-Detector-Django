@@ -11,8 +11,8 @@ from django.views.decorators.csrf import csrf_exempt
 # -------------------------
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-model1 = joblib.load(os.path.join(BASE_DIR, "mySVCModel1.pkl"))
-model2 = joblib.load(os.path.join(BASE_DIR, "myModel3.pkl"))
+model1 = joblib.load(os.path.join(BASE_DIR, "Spam6", "algo1_svm.pkl"))
+model2 = joblib.load(os.path.join(BASE_DIR, "Spam6", "algo2_rf.pkl"))
 
 # -------------------------
 # Views
