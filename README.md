@@ -1,4 +1,4 @@
-# SPAMO – AI Spam Message Detector
+# SPAMO – Spam Message Detector
 
 SPAMO is an AI-powered spam message detection system built using Machine Learning and Django.  
 It classifies SMS messages as **Spam** or **Not Spam (Ham)** using trained ML models.
